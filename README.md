@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" alt="Meta Ads Skills: Facebook and Instagram ads where the creative does the targeting" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-9-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.4.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-9-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Facebook and Instagram ads where the creative does the targeting.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -36,7 +36,7 @@ npx skills add pengirlchetna/meta-ads-skills
 <p align="center"><a href="skills/ad-copy-variants/SKILL.md"><img src="assets/cards/ad-copy-variants.svg" width="49%" alt="ad-copy-variants: RSA, Meta, LinkedIn and X copy, one change per variant, inside character limits"></a></p>
 
 <details>
-<summary><b>🧮 4 scripts do the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 5 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
@@ -46,6 +46,7 @@ npx skills add pengirlchetna/meta-ads-skills
 | `scripts/cpa_split.py` | CPA change split into CPM, CTR and CVR |
 | `scripts/fatigue.py` | Flags fatiguing ads from a daily CSV export |
 | `scripts/char_check.py` | Ad copy character limits per platform |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 </details>
 
