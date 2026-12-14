@@ -1,15 +1,15 @@
 {
-  "name": "meta-ads-skills",
+  "name": "meta-ads-autopilot",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "Meta Ads Skills by Chetna Sharma: Facebook and Instagram ads where the creative does the targeting.",
+  "description": "Meta Ads Autopilot by Chetna Sharma: Facebook and Instagram ads where the creative does the targeting.",
   "plugins": [
     {
-      "name": "meta-ads-skills",
+      "name": "meta-ads-autopilot",
       "source": "./",
-      "description": "Meta Ads Skills by Chetna Sharma: Facebook and Instagram ads where the creative does the targeting.",
-      "version": "0.5.2",
+      "description": "Meta Ads Autopilot by Chetna Sharma: Facebook and Instagram ads where the creative does the targeting.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",
