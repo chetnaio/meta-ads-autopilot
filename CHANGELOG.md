@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.4 (2026-12-16)
+
+- `meta-ads-audit` checks Automatic events (Meta's AI adding standard events to existing pixels, switching on from 7 Jan 2027 unless you opt out) so a second Purchase or Lead doesn't skew optimisation.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from meta-ads-skills to meta-ads-autopilot. Old links and install commands redirect.
