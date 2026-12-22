@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.5.4 (2026-12-16)
 
 - `meta-ads-audit` checks Automatic events (Meta's AI adding standard events to existing pixels, switching on from 7 Jan 2027 unless you opt out) so a second Purchase or Lead doesn't skew optimisation.
